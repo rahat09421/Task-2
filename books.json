@@ -1,0 +1,15 @@
+[
+    {
+        "book_id": "1",
+        "title": "ALi",
+        "author": "jalo",
+        "quantity": "11"
+    },
+    {
+        "book_id": "2",
+        "title": "Prince",
+        "author": "Bachlor",
+        "quantity": "1",
+        "max_quantity": "1"
+    }
+]
